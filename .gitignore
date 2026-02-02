@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+
+# PyTorch / Training artifacts
+*.pth
+*.pt
+*.onnx
+
+# Data
+data/
+datasets/
+
+# Logs & profiling outputs
+*.log
+*.json
+*.csv
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
